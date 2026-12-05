@@ -1,30 +1,7 @@
-<a href="https://pratk.in" target="_blank" rel="noopener noreferrer">
-  <picture width="100%">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-banner-light.svg">
-    <img alt="Visit pratk.in" src="./profile-banner-light.svg">
-  </picture>
-</a>
+ <a href="https://pratk.in" target="_blank" rel="noopener noreferrer">   <picture width="100%">     <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-banner-dark.svg">     <source media="(prefers-color-scheme: light)" srcset="./assets/profile-banner-light.svg">     <img alt="Visit pratk.in" src="./profile-banner-light.svg">   </picture> </a>
+
+<table>   <tr>     <td width="50%" valign="top">       <sub>01 / READING</sub><br /><br />       <a href="https://github.com/prateekshrm/readwiki"><strong>ReadWiki</strong></a><br /><br />       Modern Wikipedia reader with a clean, distraction-free reading experience.<br /><br />       <sub>React Native · Expo · TypeScript</sub>     </td>     <td width="50%" valign="top">       <sub>02 / AI & PRIVACY</sub><br /><br />       <a href="https://github.com/prateekshrm/arctyc"><strong>Arctyc</strong></a><br /><br />       Offline AI chat app for running open-source language models directly on your phone.<br /><br />       <sub>React Native · Expo · TypeScript</sub>     </td>   </tr> </table>
 
 <br>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <sub>01 / READING</sub><br /><br />
-      <a href="https://github.com/prateekshrm/readwiki"><strong>ReadWiki</strong></a><br />
-      Modern Wikipedia reader with a clean, distraction-free reading experience.<br /><br />
-      <sub>React Native · Expo · TypeScript</sub>
-    </td>
-    <td width="50%" valign="top">
-      <sub>02 / COMMUNITY</sub><br /><br />
-      <a href="https://github.com/prateekshrm/parisar"><strong>PariSar</strong></a><br />
-      Comprehensive residential society management with visitors, complaints, and amenities.<br /><br />
-      <sub>React Native · Express · MongoDB</sub>
-    </td>
-  </tr>
-</table>
-
-<p align="center" style="white-space: nowrap;">
-  <a href="https://pratk.in"><img src="https://img.shields.io/badge/pratk.in-000000?style=for-the-badge"></a>&nbsp;&nbsp;<a href="https://x.com/prateek_shrm"><img src="https://img.shields.io/badge/-000000?style=for-the-badge&logo=x&logoColor=white"></a>&nbsp;&nbsp;<a href="https://linkedin.com/in/prateekshrm"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-</p>
+<p align="center" style="white-space: nowrap;">   <a href="https://pratk.in"><img src="https://img.shields.io/badge/pratk.in-000000?style=for-the-badge"></a>&nbsp;&nbsp;<a href="https://x.com/prateek_shrm"><img src="https://img.shields.io/badge/-000000?style=for-the-badge&logo=x&logoColor=white"></a>&nbsp;&nbsp;<a href="https://linkedin.com/in/prateekshrm"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white"></a> </p>
